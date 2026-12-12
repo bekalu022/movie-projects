@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieHub - Discover Movies</title>
+  <link rel="stylesheet" href="cc.css">
+  <script src="jj.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="#">Movie<span>Hub</span> 🎬</a>
+
+    <nav>
+      <button class="nav-btn active" id="homeBtn">Home</button>
+      <button class="nav-btn" id="watchlistBtn">
+        My Watchlist <span id="watchlistCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>Discover Your Next Favorite Movie</h1>
+      <p>Explore popular movies, search, and build your watchlist.</p>
+
+      <form id="searchForm" class="search-form">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search for a movie..."
+          autocomplete="off"
+        >
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <section class="filter-section">
+      <h2 id="sectionTitle">Popular Movies</h2>
+
+      <select id="genreFilter">
+        <option value="">All Genres</option>
+      </select>
+    </section>
+
+    <p id="message" class="message">Loading movies...</p>
+
+    <section id="movieContainer" class="movie-grid"></section>
+
+  </main>
+
+  <!-- Movie Details Modal -->
+  <div id="movieModal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">×</button>
+      <div id="movieDetails"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>
+      This product uses the TMDB API but is not endorsed or certified by TMDB.
+    </p>
+  </footer>
+
+</body>
+</html>
